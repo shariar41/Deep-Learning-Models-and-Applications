@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Deep-Learning-Models-and-Applications", "Deep-Learning-Models-and-Applications.pyproj", "{ED5DA4A3-DA30-42DE-8809-460086D2777B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED5DA4A3-DA30-42DE-8809-460086D2777B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED5DA4A3-DA30-42DE-8809-460086D2777B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62276194-D3BE-4926-9DD3-D14696F55CC8}
+	EndGlobalSection
+EndGlobal

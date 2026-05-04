@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|solutionrelative:Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|solutionrelative:Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|solutionrelative:Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|solutionrelative:Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{ED5DA4A3-DA30-42DE-8809-460086D2777B}|Deep-Learning-Models-and-Applications.pyproj|solutionrelative:Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Network.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py",
+              "RelativeDocumentMoniker": "Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py",
+              "RelativeToolTip": "Visual_Embedding_and_Similarity_Learning_Models\\ArcFaceV2\\Network.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-04T00:34:29.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Visualize.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py",
+              "RelativeDocumentMoniker": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py",
+              "RelativeToolTip": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\Visualize.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-04T00:17:49.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SiameseMNIST.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py",
+              "RelativeDocumentMoniker": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py",
+              "RelativeToolTip": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseMNIST.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-04T00:17:45.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SiameseNetwork.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py",
+              "RelativeDocumentMoniker": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py",
+              "RelativeToolTip": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\SiameseNetwork.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-04T00:17:43.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrainClassifier.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py",
+              "RelativeDocumentMoniker": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\Github repositories\\Deep-Learning-Models-and-Applications\\Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py",
+              "RelativeToolTip": "Visual_Embedding_and_Similarity_Learning_Models\\SiameseMNIST\\TrainClassifier.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-04T00:17:35.456Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
